@@ -2,12 +2,12 @@ pipeline {
     agent any
 
     environment {
-        SSH_CRED = 'jenkins-WorkerNode-1'
-        SERVER_IP = '172.31.20.247'
-        REMOTE_USER = 'ubuntu'
-        APP_DIR = '/home/ubuntu/python-app'
-        BRANCH = 'main'
-        REPO_URL = 'https://github.com/rohannhere/python-app.git'
+        SSH_CRED = 'jenkins-WorkerNode-1' //credentials created while creating node 
+        SERVER_IP = '172.31.20.247' //private IP of worker node
+        REMOTE_USER = 'ubuntu' //user on remote server (worker or prod)
+        APP_DIR = '/home/ubuntu/python-app' //where to deploy app
+        BRANCH = 'main' //branch of the repo 
+        REPO_URL = 'https://github.com/rohannhere/python-app.git' //repo to clone
     }
 
     stages {
